@@ -1,0 +1,24 @@
+# 个人运行数据与隐私记录（严禁提交）
+rules.txt
+proxy_rules.txt
+settings.txt
+ip_history.tsv
+traffic_history.tsv
+*.csv
+*.log
+
+# 编译产物、驱动二进制与发布压缩包（通过 GitHub Releases 分发）
+DirectApp.exe
+DirectApp_new.exe
+WinDivert.dll
+WinDivert64.sys
+release/
+*.zip
+icon_preview.png
+
+# 系统与编辑器杂项
+.DS_Store
+Thumbs.db
+.vs/
+bin/
+obj/
